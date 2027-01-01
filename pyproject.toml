@@ -1,0 +1,35 @@
+[project]
+name = "nexus-ai"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "dejasini", email = "dejasinikamaraj@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "docling>=2.157.0",
+    "fastapi[standard]>=0.165.2",
+    "langchain>=1.5.2",
+    "langchain-chroma>=1.2.0",
+    "langchain-core>=1.9.2",
+    "langchain-groq>=1.2.1",
+    "langchain-huggingface>=1.3.0",
+    "langchain-openai>=1.8.8",
+    "langchain-text-splitters>=1.2.0",
+    "langgraph>=1.2.25",
+    "pymupdf>=2.2",
+    "python-dotenv>=1.2.4",
+    "qdrant-client>=1.20.0",
+    "rank-bm25>=0.2.2",
+    "sentence-transformers>=6.3.0",
+    "streamlit>=1.68.0",
+    "uvicorn>=0.56.0",
+]
+
+[project.scripts]
+nexus-ai = "nexus_ai:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
